@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basic Store</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#" aria-label="Home">Basic Store</a>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Welcome to Basic Store</h1>
+      <p>Your one-stop shop for simple, quality items.</p>
+      <a href="#products">Shop Now</a>
+    </section>
+
+    <section id="products" aria-labelledby="products-title">
+      <h2 id="products-title">Featured Products</h2>
+      <div class="product-grid">
+        <article class="product" aria-labelledby="product-1-title">
+          <h3 id="product-1-title">Product One</h3>
+          <model-viewer src="assets/flower-25.glb" alt="Flower model" 
+          ar camera-controls></model-viewer>      
+        </article>
+
+        <article class="product" aria-labelledby="product-2-title">
+          <h3 id="product-2-title">Product Two</h3>
+          <img src="https://via.placeholder.com/300x200" alt="Product Two image" />
+        </article>
+
+        <article class="product" aria-labelledby="product-3-title">
+          <h3 id="product-3-title">Product Three</h3>
+          <img src="https://via.placeholder.com/300x200" alt="Product Three image" />
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <p>&copy; <span id="year"></span> Basic Store</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
