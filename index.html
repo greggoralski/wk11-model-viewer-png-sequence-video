@@ -1,61 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Basic Store</title>
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
-  <link rel="stylesheet" href="css/styles.css" />
-</head>
-<body>
-  <header>
-    <nav>
-      <a href="#" aria-label="Home">Basic Store</a>
-      <ul>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Humber Cakes</title>
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
+    ></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#" aria-label="Home"
+          >Humber Cakes - not to be used in your project</a
+        >
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div id="main-content">
+        <section id="hero" class="content-section" aria-labelledby="hero-title">
+          <video
+            id="animated-image"
+            src="assets/pear-tree.mp4"
+            muted
+            playsinline
+          ></video>
+          <div class="section-content">
+            <h1 id="hero-title">Welcome to Humber Cakes</h1>
+            <p id="hero-description">
+              Handcrafted cakes made with love and the finest ingredients. At
+              Humber Cakes, we believe every celebration deserves something
+              special. Our master bakers combine traditional techniques with
+              modern creativity to bring you cakes that are as beautiful as they
+              are delicious.
+            </p>
+            <p>
+              From elegant wedding cakes to fun birthday creations, we work
+              closely with you to design the perfect cake for your occasion.
+              Using only premium, locally-sourced ingredients, we ensure every
+              slice is a moment to remember. Whether you're planning a grand
+              celebration or a intimate gathering, let Humber Cakes make your
+              sweet dreams come true.
+            </p>
+            <a href="#products" id="hero-button">View Our Cakes</a>
+            <div class="image-gallery">
+              <img
+                src="assets/IMG_2461.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2465 2.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2481.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2493.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+            </div>
+          </div>
+        </section>
+        <section
+          id="about"
+          class="content-section"
+          aria-labelledby="about-title"
+        >
+          <model-viewer
+            class="large-3d-model"
+            id="hero-model"
+            src="assets/Macaron_cake.glb"
+            alt="Cake model"
+            poster="assets/IMG_2461.jpeg"
+            camera-controls
+            interaction-prompt
+            disable-zoom
+          ></model-viewer>
+          <div class="section-content">
+            <h2 id="about-title">About Humber Cakes</h2>
+            <p id="about-description">
+              Humber Cakes is a family-owned bakery that has been serving the
+              community for over 20 years. We are committed to using only the
+              finest ingredients and to providing the best possible service to
+              our customers.
+            </p>
+            <p id="about-description">
+              We are committed to using only the finest ingredients and to
+              providing the best possible service to our customers.
+            </p>
+            <div class="image-gallery">
+              <img
+                src="assets/IMG_2461.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2464.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2481.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+              <img
+                src="assets/IMG_2479.jpeg"
+                class="small-image"
+                alt="Macaron cake"
+              />
+            </div>
+            <p id="about-description">
+              We are committed to using only the finest ingredients and to
+              providing the best possible service to our customers.
+            </p>
+          </div>
+        </section>
+        <section id="products">
+          <h2 id="products-title">Our Cakes</h2>
+          <div class="product-grid">
+            <article class="product">
+              <h3 id="product-1-title">Classic Birthday Cake</h3>
+              <model-viewer
+                src="assets/flower-25.glb"
+                alt="Classic birthday cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
 
-  <main>
-    <section id="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title">Welcome to Basic Store</h1>
-      <p>Your one-stop shop for simple, quality items.</p>
-      <a href="#products">Shop Now</a>
-    </section>
+            <article class="product">
+              <h3 id="product-2-title">Black Forest Cake</h3>
+              <model-viewer
+                src="assets/blackforest.glb"
+                alt="Black forest cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
 
-    <section id="products" aria-labelledby="products-title">
-      <h2 id="products-title">Featured Products</h2>
-      <div class="product-grid">
-        <article class="product" aria-labelledby="product-1-title">
-          <h3 id="product-1-title">Product One</h3>
-          <model-viewer src="assets/flower-25.glb" alt="Flower model" 
-          ar camera-controls></model-viewer>      
-        </article>
+            <article class="product">
+              <h3 id="product-3-title">Wedding Cake</h3>
+              <model-viewer
+                src="assets/wedding-cake.glb"
+                alt="Wedding cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
+          </div>
+        </section>
+        <section id="more-cakes">
+          <h2 id="products-title">More Cakes</h2>
+          <div class="product-grid">
+            <article class="product">
+              <h3 id="product-1-title">Classic Birthday Cake</h3>
+              <model-viewer
+                src="assets/flower-25.glb"
+                alt="Classic birthday cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
 
-        <article class="product" aria-labelledby="product-2-title">
-          <h3 id="product-2-title">Product Two</h3>
-          <img src="https://via.placeholder.com/300x200" alt="Product Two image" />
-        </article>
+            <article class="product">
+              <h3 id="product-2-title">Black Forest Cake</h3>
+              <model-viewer
+                src="assets/blackforest.glb"
+                alt="Black forest cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
 
-        <article class="product" aria-labelledby="product-3-title">
-          <h3 id="product-3-title">Product Three</h3>
-          <img src="https://via.placeholder.com/300x200" alt="Product Three image" />
-        </article>
+            <article class="product">
+              <h3 id="product-3-title">Wedding Cake</h3>
+              <model-viewer
+                src="assets/wedding-cake.glb"
+                alt="Wedding cake model"
+                ar
+                camera-controls
+              ></model-viewer>
+            </article>
+          </div>
+        </section>
       </div>
-    </section>
-  </main>
+    </main>
 
-  <footer id="about">
-    <p>&copy; <span id="year"></span> Basic Store</p>
-  </footer>
+    <footer id="about">
+      <p>Humber Cakes - Handcrafted with Love</p>
+    </footer>
 
-  <script src="js/main.js"></script>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
+    <script src="js/main.js"></script>
+  </body>
 </html>
-
